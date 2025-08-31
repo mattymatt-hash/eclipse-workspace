@@ -1,0 +1,9 @@
+# Eclipse-specific files
+.metadata/
+*.log
+*.recommenders/
+bin/
+*.class
+*.project
+*.classpath
+.settings/
